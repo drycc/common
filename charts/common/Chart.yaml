@@ -4,6 +4,6 @@ home: https://github.com/drycc/common
 description: Drycc Common
 maintainers:
 - name: Team Drycc
-  email: team@drycc.cc
+  email: team@drycc.dev
 type: library
 version: v1.1.4
